@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; margin: 20px; text-align: center; }
+#tracker { max-width: 600px; margin: auto; }
+#map { border: 1px solid #ccc; margin: 20px 0; }
+button { padding: 10px 20px; font-size: 16px; margin: 5px; }
+ul { list-style: none; padding: 0; max-height: 200px; overflow-y: auto; }
+li { margin: 5px 0; background: #f0f0f0; padding: 5px; font-size: 14px; }

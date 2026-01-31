@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoTracker Pro - Real Tracker</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>GeoTracker Pro - Real Tracker</h1>
+    <div id="tracker">
+        <button id="trackBtn" onclick="toggleTracking()">Start Tracking</button>
+        <p id="status">Click to start real-time tracking.</p>
+        <div id="map" style="height: 400px;"></div>
+        <p>Current Coordinates: <span id="coords">N/A</span></p>
+        
+        <h2>Location History</h2>
+        <ul id="locationLog"></ul>
+        <button onclick="clearLog()">Clear History</button>
+        
+        <h2>Add Tracked Contact</h2>
+        <input type="tel" id="phoneInput" placeholder="Enter phone number (e.g., +1234567890)">
+        <button onclick="addContact()">Add Contact</button>
+        <ul id="contactList"></ul>
+    </div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
